@@ -1,0 +1,16 @@
+# Dados brutos (baixar do Kaggle, ver README)
+data/
+*.csv
+
+# Exceção: resultados exportados da gold entram no repositório
+!exports/*.csv
+
+# Python / Streamlit
+__pycache__/
+.venv/
+.streamlit/secrets.toml
+.env
+
+# Sistema
+Thumbs.db
+.DS_Store
