@@ -2,7 +2,7 @@
 
 <img src="docs/prints/24_streamlit_painel_topo.png" alt="Campeões são 36% dos domicílios, geram 67% da receita e recebem 70% dos envios de campanha" width="700">
 
-**Painel ao vivo:** _link do Streamlit Community Cloud_
+**Painel ao vivo:** [rfm-verba-crm.streamlit.app](https://rfm-verba-crm.streamlit.app/)
 
 ## Resumo
 
